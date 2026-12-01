@@ -38,6 +38,9 @@ app.get("/api/test-db", async (req, res) => {
         });
     }
 });
+const podRoutes = require("./routes/podRoutes");
+
+app.use("/api/pods", podRoutes);
 // Server port
 const PORT = 5000;
 
